@@ -1,0 +1,116 @@
+{
+  "summary": {
+    "total_tasks": 15,
+    "completed_tasks": 9,
+    "in_progress_tasks": 2,
+    "pending_tasks": 3,
+    "cancelled_tasks": 1,
+    "completion_rate_pct": 64.3,
+    "overdue_tasks": 1,
+    "total_estimated_hours": 51.5,
+    "total_actual_hours": 37.5,
+    "estimation_efficiency_pct": 101.6,
+    "avg_completion_hours": 3.5,
+    "productivity_score": 80.0
+  },
+  "categories": {
+    "Documentation": {
+      "total": 2,
+      "completed": 1,
+      "completion_rate_pct": 50.0,
+      "estimated_hours": 7.0,
+      "actual_hours": 4.5
+    },
+    "Engineering": {
+      "total": 5,
+      "completed": 4,
+      "completion_rate_pct": 80.0,
+      "estimated_hours": 25.5,
+      "actual_hours": 23.5
+    },
+    "Operations": {
+      "total": 2,
+      "completed": 1,
+      "completion_rate_pct": 50.0,
+      "estimated_hours": 5.0,
+      "actual_hours": 1.5
+    },
+    "Planning": {
+      "total": 3,
+      "completed": 2,
+      "completion_rate_pct": 66.7,
+      "estimated_hours": 6.5,
+      "actual_hours": 5.5
+    },
+    "Research": {
+      "total": 3,
+      "completed": 1,
+      "completion_rate_pct": 50.0,
+      "estimated_hours": 7.5,
+      "actual_hours": 2.5
+    }
+  },
+  "priority_distribution": {
+    "Low": {
+      "Pending": 0,
+      "In Progress": 0,
+      "Completed": 1,
+      "Cancelled": 1
+    },
+    "Medium": {
+      "Pending": 2,
+      "In Progress": 0,
+      "Completed": 3,
+      "Cancelled": 0
+    },
+    "High": {
+      "Pending": 1,
+      "In Progress": 2,
+      "Completed": 3,
+      "Cancelled": 0
+    },
+    "Critical": {
+      "Pending": 0,
+      "In Progress": 0,
+      "Completed": 2,
+      "Cancelled": 0
+    }
+  },
+  "daily_completion_trend": [
+    {
+      "date": "2026-11-18",
+      "completed_count": 1,
+      "actual_hours": 4.5
+    },
+    {
+      "date": "2026-11-19",
+      "completed_count": 1,
+      "actual_hours": 7.0
+    },
+    {
+      "date": "2026-11-21",
+      "completed_count": 2,
+      "actual_hours": 7.5
+    },
+    {
+      "date": "2026-11-22",
+      "completed_count": 1,
+      "actual_hours": 1.5
+    },
+    {
+      "date": "2026-11-23",
+      "completed_count": 1,
+      "actual_hours": 2.5
+    },
+    {
+      "date": "2026-11-24",
+      "completed_count": 2,
+      "actual_hours": 6.5
+    },
+    {
+      "date": "2026-11-25",
+      "completed_count": 1,
+      "actual_hours": 2.0
+    }
+  ]
+}
